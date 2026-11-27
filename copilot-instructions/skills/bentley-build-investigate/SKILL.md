@@ -38,6 +38,7 @@ Help with Bentley Build (BB) topics in this repository: running builds, diagnosi
 - `$(SrcRoot)BuildStrategies` build strategies
 - `$(SrcRoot)teamConfig` pin referenced repositories versions
 - `build\BB` in this repository defines the branch building strategy
+- `build\Azur` contains Azur pipelines definitions
 
 ## PowerPlatform sources
 
