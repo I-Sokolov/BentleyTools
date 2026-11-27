@@ -19,7 +19,7 @@ Never invent, assume, or guess the meaning/behavior of a `bb`/`bmake`/BentleyBui
 
 ## Relevant folders
 
-- `$(SrcRoot)` — repo tree root; search here for `.mke`/`.mki`, `*.csproj`/`*.vcxproj`, and `*.PartFile.xml` files.
+- `$(SrcRoot)` — search here for `.mke`/`.mki`, `*.csproj`/`*.vcxproj`, and `*.PartFile.xml` files.
 - `$(OutRoot)Winx64\LogFiles` — inspect after a build to confirm success/failure, especially the latest files.
 - `build\BB` in this repository defines the branch building strategy and how `bb` is invoked/initialized in this workspace.
 

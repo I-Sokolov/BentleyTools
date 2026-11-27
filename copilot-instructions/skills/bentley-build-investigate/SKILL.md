@@ -35,9 +35,19 @@ Help with Bentley Build (BB) topics in this repository: running builds, diagnosi
 - `$(OutRoot)Winx64\LogFiles` log files inspect for errors, especially the latest files
 - `$(SrcRoot)BentleyBuild` contains build scripts, mainly *.py
 - `$(SrcRoot)building\buildingtools`
-- `$(SrcRoot)BuildStrategiesA` build strategies
+- `$(SrcRoot)BuildStrategies` build strategies
 - `$(SrcRoot)teamConfig` pin referenced repositories versions
 - `build\BB` in this repository defines the branch building strategy
+
+## PowerPlatform sources
+
+The `PowerPlatform` repository (referenced as a `GitRepository`/`SubPart` source in `$(SrcRoot)teamConfig`) contains sources for ustation, DgnView, geometry libs, 
+and other DLLs consumed by this repository as prebuilt/LKG dependencies — it is not checked out under this repo's `src` tree.
+
+- Ask for the PowerPlatform local copy path when an investigation needs to look at its sources (for example, a missing symbol/macro traced to a `PowerPlatform:*` `SubPart`/binding).
+- Remember the confirmed path and offer it as the default the next time it's needed.
+- Verify the path exists before searching it and warn if it doesn't.
+- If the user has no local checkout, note that the repository can be accessed at `https://dev.azure.com/bentleycs/_git/PowerPlatform`.
 
 ## Common `bb` usage
 

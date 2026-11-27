@@ -53,8 +53,13 @@ Collect missing inputs one at a time. Use the host's structured question tool wh
 1. If the destination document exists: 
   - ask the user if he wants to edit the document
   - ask what to edit
-  - make a backup copy
+  - before editing, check whether the destination file may have changed since the assistant last read/wrote it (e.g. compare last-modified timestamp, or reopen and re-read current content) — the document may have been edited by the user (e.g. manually in Word) or by another user/process since this session last touched it. Never assume the last version this session produced is still the current one; always re-read the actual current file content immediately before editing it.
+  - make a backup copy of the current (just re-read) destination file
+  - keep the backup copy until the user confirms the update is satisfactory; never delete or overwrite it as part of routine cleanup
   - edit it in place conceptually: preserve its useful content, styles, section order, headers, footers, tables, diagrams, links, and document properties unless the request requires a change.
+  - edit surgically: open the existing destination document itself and insert/update only the specific section(s) the request targets (e.g. append one new "Bug NNNNNNN" sub-section), leaving all other paragraphs, tables, headings, images, and manual edits untouched. Never regenerate the whole document from a template/script when updating an existing document, since that discards any manual edits made directly in the document (e.g. in Word) since it was last generated.
+  - if a full script-based generator was used to originally create the document, do not rerun it against an existing, possibly manually-edited destination; instead adapt the generator (or write a small targeted patch) that opens the current destination file and only adds/modifies the requested section(s).
+  - when editing an existing document with Microsoft Word automation, record changes as Word Track Changes (revisions) rather than silent edits: before editing, save the current `Application.UserName`/`UserInitials`, temporarily set `UserName` to `"<current user name> [copilot]"` (append the suffix, do not replace the real user's name) so reviewers can see the edit was AI-assisted, enable `Document.TrackRevisions = True`, make the edits, then restore the original `UserName`/`UserInitials` (leave `TrackRevisions` enabled). Skip Track Changes only if the user explicitly asks for a clean (non-tracked) edit.
 2. If creating a document, use the template and examples. Keep document structure and visual conventions.
 3. Prefer an installed document/Word tool. On Windows, Microsoft Word automation is preferred for high-fidelity edits. Use a DOCX library such as `python-docx` only when it will preserve the required document features.
 4. Keep the content concise, technical, evidence-based, and suitable for engineering review.
@@ -101,6 +106,7 @@ Before reporting success:
 - Confirm required headings, work item links, tables, images, and captions are present.
 - Confirm no unresolved placeholders remain unless they are deliberately marked as pending.
 - Confirm an update did not remove unrelated existing content or formatting.
+- When updating an existing document, diff the new version against the pre-edit backup copy (e.g. compare paragraph/heading/table counts and spot-check text) to confirm only the intended section(s) changed and nothing else was lost.
 
 Finish with the full output path and a short statement of what was created or updated.
 
