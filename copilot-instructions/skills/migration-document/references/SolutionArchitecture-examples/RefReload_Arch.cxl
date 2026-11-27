@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmap xmlns:dcterms="http://purl.org/dc/terms/" xmlns="http://cmap.ihmc.us/xml/cmap/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
+    <res-meta>
+        <dc:title>RefReload_Arch.cmap</dc:title>
+        <dcterms:created>2026-08-17T12:29:23-03:00</dcterms:created>
+        <dcterms:modified>2026-08-17T12:29:23-03:00</dcterms:modified>
+        <dc:language>en</dc:language>
+        <dc:format>x-cmap/x-storable</dc:format>
+        <dc:publisher>FIHMC CmapTools 6.04</dc:publisher>
+        <dc:source>cmap:20YYRPWLK-1XPRP9B-1:external-folder:file:////W:/DevArea/Bentley/OBD.26.IFC/src/building/OpenBuildings/.github/skills/migration-document/references/SolutionArchitecture-examples/RefReload_Arch.cmap</dc:source>
+    </res-meta>
+    <map width="1201" height="532">
+        <concept-list>
+            <concept id="1YTCFSS07-1R6RCTS-81Y" label="Application-specific Layer&#xa;has references to application logic, application state&#xa;mostly acts as an aggregation of components in the layers below"/>
+            <concept id="1YTCG04P5-2921BN9-9PX" parent-id="1YTCFZXH9-26KN165-9JR" label="References" group-order="6"/>
+            <concept id="1YTCFXFHP-2BXS04K-8V3" parent-id="1YTCFZXH9-26KN165-9JR" label="Modified Library" group-order="2"/>
+            <concept id="1YTCN9W2H-1XWP01-FC7" parent-id="1YTCFZXH9-26KN165-9JR" label="Comments" group-order="9"/>
+            <concept id="22VWC6PJ9-BF1VMD-6H6" parent-id="22X3H6D28-12WTWPB-Q0" label="" group-order="11"/>
+            <concept id="1YTCFVV0V-12JY5SQ-89M" parent-id="1YTCFZXH9-26KN165-9JR" label="Legend" group-order="5"/>
+            <concept id="22VWC77TN-FMPKS6-6J0" label="" group-order="0"/>
+            <concept id="1YTCBJLZV-Y3ZNNH-7F4" parent-id="22X3H6D28-12WTWPB-Q0" label="" group-order="12"/>
+            <concept id="22VWC3QLW-76BPZY-604" parent-id="22X3H6D28-12WTWPB-Q0" label="ProStructuresHdl.dll" group-order="10"/>
+            <concept id="22QYV8SWD-222740X-Y2" parent-id="22X3H6D28-12WTWPB-Q0" label="TfDrawingRuleManager.dll" group-order="1"/>
+            <concept id="22QZLP1YB-4DSM8X-PWS" parent-id="22X3H6D28-12WTWPB-Q0" label="TfHandlers.dll" group-order="9"/>
+            <concept id="22SQQ6T2P-ZWQQ1J-32L" parent-id="22X3H6D28-12WTWPB-Q0" label="Bentley.Building.CacheProcessManager.dll" group-order="6"/>
+            <concept id="1YTCFYPT1-14Y6WP0-98P" parent-id="1YTCFZXH9-26KN165-9JR" label="Referenced Library" group-order="4"/>
+            <concept id="22QYV8BZ0-Y8Z2V9-W6" parent-id="22X3H6D28-12WTWPB-Q0" label="TfDrawings.dll" group-order="4"/>
+            <concept id="1YTCG100Z-25LJLRQ-9WL" parent-id="1YTCFZXH9-26KN165-9JR" label="Referencing Library" group-order="7"/>
+            <concept id="1YTCG1B2Z-1ZTCFR7-9XG" parent-id="1YTCFZXH9-26KN165-9JR" label="Referenced Library" group-order="8"/>
+            <concept id="22X3H6D28-12WTWPB-Q0" label="????"/>
+            <concept id="1YTCFWQ5J-2DRQ06C-8MJ" parent-id="1YTCFZXH9-26KN165-9JR" label="New Library" group-order="3"/>
+            <concept id="1YTC9Y0QR-BV2N9R-44C" parent-id="22X3H6D28-12WTWPB-Q0" label="Application Layer" group-order="3"/>
+            <concept id="21XVVNHS2-1933XCP-5YP" parent-id="22X3H6D28-12WTWPB-Q0" label="TfElement.dll" group-order="2"/>
+            <concept id="1YTCNBKN3-CQP4N6-FN2" parent-id="1YTCFZXH9-26KN165-9JR" label="A comment" group-order="10"/>
+            <concept id="22QYVHDGR-1HX6CSD-1NH" parent-id="22X3H6D28-12WTWPB-Q0" label="Structural.dll" group-order="7"/>
+            <concept id="1YTCFY0W6-KBM38M-94P" parent-id="1YTCFZXH9-26KN165-9JR" label="Removed Library" group-order="1"/>
+            <concept id="1YTCFZXH9-26KN165-9JR" label="????"/>
+            <concept id="22VWC759M-590JMW-6HS" label="" group-order="0"/>
+            <concept id="22QYVDZW0-WG8MNS-19P" parent-id="22X3H6D28-12WTWPB-Q0" label="ProStructuresExtensions.dll" group-order="8"/>
+        </concept-list>
+        <connection-list>
+            <connection id="22VYC7P5W-PMTLX8-T6" from-id="21XVVNHS2-1933XCP-5YP" to-id="22SQQ6T2P-ZWQQ1J-32L"/>
+            <connection id="22VWC5W7D-136F53K-69S" from-id="22QYVDZW0-WG8MNS-19P" to-id="22VWC3QLW-76BPZY-604"/>
+            <connection id="22VYC7JTX-GZ16C8-SV" from-id="22QYV8SWD-222740X-Y2" to-id="22SQQ6T2P-ZWQQ1J-32L"/>
+            <connection id="22VYC8NHX-1HZ4TPL-W1" from-id="22QYVHDGR-1HX6CSD-1NH" to-id="22SQQ6T2P-ZWQQ1J-32L"/>
+            <connection id="22VYC9269-1V4K28M-WR" from-id="22QYVDZW0-WG8MNS-19P" to-id="22SQQ6T2P-ZWQQ1J-32L"/>
+            <connection id="22VYC8V41-Y2MQS5-WD" from-id="22QZLP1YB-4DSM8X-PWS" to-id="22SQQ6T2P-ZWQQ1J-32L"/>
+            <connection id="1YTCG1TMV-1K67Z6V-9Z7" from-id="1YTCG100Z-25LJLRQ-9WL" to-id="1YTCG1B2Z-1ZTCFR7-9XG"/>
+            <connection id="22VYC871P-1K8ZMBH-VL" from-id="22QYV8BZ0-Y8Z2V9-W6" to-id="22SQQ6T2P-ZWQQ1J-32L"/>
+        </connection-list>
+        <concept-appearance-list>
+            <concept-appearance id="1YTCFSS07-1R6RCTS-81Y" x="1009" y="273" width="402" height="49" font-leading="30.0" background-color="240,240,240,0" border-color="0,0,0,255" border-shape="rectangle" text-alignment="center"/>
+            <concept-appearance id="1YTCG04P5-2921BN9-9PX" x="67" y="328" width="91" height="25" font-style="bold" font-leading="30.0" background-image-style="full" stylesheet-id="1YTCB4F18-F3W3HH-5JJ"/>
+            <concept-appearance id="1YTCFXFHP-2BXS04K-8V3" x="91" y="244" width="113" height="28" background-image-style="full" stylesheet-id="1YTCG3CQZ-164KH1B-BBM"/>
+            <concept-appearance id="1YTCN9W2H-1XWP01-FC7" x="71" y="481" width="87" height="25" font-style="bold" font-leading="30.0" background-image-style="full" stylesheet-id="1YTCB4F18-F3W3HH-5JJ"/>
+            <concept-appearance id="22VWC6PJ9-BF1VMD-6H6" x="223" y="441" width="16" height="31" background-image-style="full" stylesheet-id="22VWC6PJ9-10ZVD84-6H9"/>
+            <concept-appearance id="1YTCFVV0V-12JY5SQ-89M" x="88" y="118" width="65" height="28" font-style="bold|underlined" font-leading="30.0" background-image-style="full" stylesheet-id="1YTCB4F18-F3W3HH-5JJ"/>
+            <concept-appearance id="22VWC77TN-FMPKS6-6J0" x="763" y="608" width="16" height="31" background-image-style="full" stylesheet-id="22VWC77TN-5RXTHG-6J3"/>
+            <concept-appearance id="1YTCBJLZV-Y3ZNNH-7F4" x="759" y="446" width="16" height="31" background-image-style="full" stylesheet-id="1YTCBJLZV-1WS84D3-7F2"/>
+            <concept-appearance id="22VWC3QLW-76BPZY-604" x="672" y="411" width="141" height="25" font-style="plain" font-leading="30.0" background-color="0,200,255,255" border-color="0,0,0,255" border-shape="rounded-rectangle" text-alignment="center"
+                min-width="141" min-height="15"/>
+            <concept-appearance id="22QYV8SWD-222740X-Y2" x="307" y="162" width="174" height="28" background-image-style="full" stylesheet-id="22QYV8SWD-1LZFHCW-Y5"/>
+            <concept-appearance id="22QZLP1YB-4DSM8X-PWS" x="640" y="245" width="99" height="25" font-style="plain" font-leading="30.0" background-color="0,200,255,255" border-color="0,0,0,255" border-shape="rounded-rectangle" text-alignment="center"/>
+            <concept-appearance id="22SQQ6T2P-ZWQQ1J-32L" x="440" y="410" width="271" height="28" font-style="plain" font-leading="30.0" background-color="0,255,0,255" border-color="0,0,0,255" border-shape="rounded-rectangle" text-alignment="center"/>
+            <concept-appearance id="1YTCFYPT1-14Y6WP0-98P" x="101" y="163" width="130" height="28" background-image-style="full" stylesheet-id="1YTCG2VZG-1NHBBFH-B4P"/>
+            <concept-appearance id="22QYV8BZ0-Y8Z2V9-W6" x="505" y="195" width="102" height="28" background-image-style="full" stylesheet-id="22QYV8BZ0-1J4FBB5-W9"/>
+            <concept-appearance id="1YTCG100Z-25LJLRQ-9WL" x="99" y="362" width="149" height="28" font-style="bold" font-leading="30.0" background-color="200,200,200,255" border-color="0,0,0,255" border-shape="rounded-rectangle" text-alignment="center"/>
+            <concept-appearance id="1YTCG1B2Z-1ZTCFR7-9XG" x="102" y="435" width="144" height="28" font-style="bold" font-leading="30.0" background-color="200,200,200,255" border-color="0,0,0,255" border-shape="rounded-rectangle" text-alignment="center"/>
+            <concept-appearance id="22X3H6D28-12WTWPB-Q0" x="491" y="284" width="583" height="374" expanded="true" font-style="plain" font-leading="30.0" background-color="240,240,240,0" border-color="0,0,0,255" border-shape="rectangle" text-alignment="center"/>
+            <concept-appearance id="1YTCFWQ5J-2DRQ06C-8MJ" x="79" y="203" width="88" height="28" background-image-style="full" stylesheet-id="1YTCG362Z-17DY9MQ-B7N"/>
+            <concept-appearance id="1YTC9Y0QR-BV2N9R-44C" x="473" y="121" width="120" height="28" background-image-style="full" stylesheet-id="1YTCB4F18-F3W3HH-5JJ"/>
+            <concept-appearance id="21XVVNHS2-1933XCP-5YP" x="404" y="223" width="95" height="25" background-image-style="full" stylesheet-id="21XVVNHS2-1MV15KQ-5YS"/>
+            <concept-appearance id="1YTCNBKN3-CQP4N6-FN2" x="73" y="508" width="77" height="17" background-image-style="full" stylesheet-id="1YTCND6ZC-10655KS-G54"/>
+            <concept-appearance id="22QYVHDGR-1HX6CSD-1NH" x="622" y="191" width="94" height="25" background-image-style="full" stylesheet-id="22QYVHDGS-7RK78F-1NL"/>
+            <concept-appearance id="1YTCFY0W6-KBM38M-94P" x="92" y="280" width="118" height="28" background-image-style="full" stylesheet-id="1YTCG3M80-120Q1YG-BFL"/>
+            <concept-appearance id="1YTCFZXH9-26KN165-9JR" x="99" y="198" width="184" height="432" expanded="true" font-leading="30.0" background-image-style="full" stylesheet-id="1YTCB2YG4-9M0GFT-571"/>
+            <concept-appearance id="22VWC759M-590JMW-6HS" x="224" y="607" width="16" height="31" background-image-style="full" stylesheet-id="22VWC759M-15MJJ5P-6HW"/>
+            <concept-appearance id="22QYVDZW0-WG8MNS-19P" x="669" y="321" width="182" height="25" background-image-style="full" stylesheet-id="22QYVDZW1-2BT5CM4-19S"/>
+        </concept-appearance-list>
+        <connection-appearance-list>
+            <connection-appearance id="22VYC7P5W-PMTLX8-T6" from-pos="center" to-pos="top" arrowhead="if-to-concept"/>
+            <connection-appearance id="22VWC5W7D-136F53K-69S" from-pos="center" to-pos="top" arrowhead="if-to-concept"/>
+            <connection-appearance id="22VYC7JTX-GZ16C8-SV" from-pos="center" to-pos="top" arrowhead="if-to-concept"/>
+            <connection-appearance id="22VYC8NHX-1HZ4TPL-W1" from-pos="center" to-pos="top" arrowhead="if-to-concept"/>
+            <connection-appearance id="22VYC9269-1V4K28M-WR" from-pos="center" to-pos="top" arrowhead="if-to-concept"/>
+            <connection-appearance id="22VYC8V41-Y2MQS5-WD" from-pos="center" to-pos="top" arrowhead="if-to-concept"/>
+            <connection-appearance id="1YTCG1TMV-1K67Z6V-9Z7" from-pos="center" to-pos="center" arrowhead="if-to-concept"/>
+            <connection-appearance id="22VYC871P-1K8ZMBH-VL" from-pos="center" to-pos="top" arrowhead="if-to-concept"/>
+        </connection-appearance-list>
+        <style-sheet-list>
+            <style-sheet id="_Default_">
+                <map-style background-color="255,255,255,0"/>
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="237,244,246,255" background-image-style="full" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+                <linking-phrase-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="1" background-color="0,0,255,0" background-image-style="full" border-color="0,0,0,0" border-style="solid" border-thickness="1"
+                    border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none"/>
+                <connection-style color="0,0,0,255" style="solid" thickness="1" type="straight" arrowhead="if-to-concept-and-slopes-up"/>
+                <resource-style font-name="SanSerif" font-size="12" font-style="plain" font-color="0,0,0,255" background-color="192,192,192,255"/>
+            </style-sheet>
+            <style-sheet id="_LatestChanges_">
+                <concept-style font-style="plain" font-leading="30.0" background-color="240,240,240,0" border-color="0,0,0,255" border-shape="rectangle" text-alignment="center"/>
+                <connection-style arrowhead="if-to-concept"/>
+            </style-sheet>
+            <style-sheet id="1YTCB4F18-F3W3HH-5JJ" name="Title">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="40" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCG3CQZ-164KH1B-BBM" name="Modified Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="22VWC6PJ9-10ZVD84-6H9" name="Invisible">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="22VWC77TN-5RXTHG-6J3" name="Invisible">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCBJLZV-1WS84D3-7F2" name="Invisible">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="22QYV8SWD-1LZFHCW-Y5" name="Modified Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCG2VZG-1NHBBFH-B4P" name="Referenced Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="200,200,200,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="22QYV8BZ0-1J4FBB5-W9" name="Modified Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCG362Z-17DY9MQ-B7N" name="New Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="0,255,0,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="21XVVNHS2-1MV15KQ-5YS" name="Modified Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCND6ZC-10655KS-G54" name="Comment">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="255,255,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="22QYVHDGS-7RK78F-1NL" name="Modified Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCG3M80-120Q1YG-BFL" name="Removed Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="255,0,0,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCB2YG4-9M0GFT-571" name="Layer">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="22VWC759M-15MJJ5P-6HW" name="Invisible">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="22QYVDZW1-2BT5CM4-19S" name="Modified Library">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-leading="30.0" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTCB29JW-2DNS1VV-4Y5" name="Invisible">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+        </style-sheet-list>
+        <extra-graphical-properties-list>
+            <properties-list id="file:////W:/DevArea/Bentley/OBD.26.IFC/src/building/OpenBuildings/.github/skills/migration-document/references/SolutionArchitecture-examples/RefReload_Arch.cmap">
+                <property key="StyleSheetGroup_0" value="//*@!#$%%^&amp;*()() No Grouped StyleSheets @:1YTCB29JW-2DNS1VV-4Y5:1YTCB2YG4-9M0GFT-571:1YTCB4F18-F3W3HH-5JJ:1YTCG2VZG-1NHBBFH-B4P:1YTCG362Z-17DY9MQ-B7N:1YTCG3CQZ-164KH1B-BBM:1YTCG3M80-120Q1YG-BFL:1YTCND6ZC-10655KS-G54"/>
+            </properties-list>
+        </extra-graphical-properties-list>
+    </map>
+</cmap>

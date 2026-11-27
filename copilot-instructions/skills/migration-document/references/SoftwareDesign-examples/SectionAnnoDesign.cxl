@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmap xmlns:dcterms="http://purl.org/dc/terms/" xmlns="http://cmap.ihmc.us/xml/cmap/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:vcard="http://www.w3.org/2001/vcard-rdf/3.0#">
+    <res-meta>
+        <dc:title>SectionAnnoDesign.cmap</dc:title>
+        <dcterms:created>2026-08-17T12:28:14-03:00</dcterms:created>
+        <dcterms:modified>2026-08-17T12:28:14-03:00</dcterms:modified>
+        <dc:language>en</dc:language>
+        <dc:format>x-cmap/x-storable</dc:format>
+        <dc:publisher>FIHMC CmapTools 6.04</dc:publisher>
+        <dc:source>cmap:20YYRPWLK-1XPRP9B-1:external-folder:file:////W:/DevArea/Bentley/OBD.26.IFC/src/building/OpenBuildings/.github/skills/migration-document/references/SoftwareDesign-examples/SectionAnnoDesign.cmap</dc:source>
+    </res-meta>
+    <map width="770" height="728">
+        <concept-list>
+            <concept id="1YPN94DQB-1P342JY-7RG" parent-id="1YPN93VQ6-1DY755C-7L8" label="Inheritance:" group-order="7"/>
+            <concept id="22C6NX5PP-K2R8Z4-2JP" parent-id="22C8PSQYW-B6G2N7-46B" label="PsElementHandler" group-order="1"/>
+            <concept id="1YPN93VQ7-3LZ0KK-7LP" parent-id="1YPN93VQ6-1DY755C-7L8" label="New Class" group-order="3"/>
+            <concept id="22C8PGRW6-1QFFF5T-32P" parent-id="22C91N9JM-2DWRDP5-SR" label="annotateXSect(), stfdrawn.c" group-order="2"/>
+            <concept id="1YPN93VQ7-TCHTJY-7LD" parent-id="1YPN93VQ6-1DY755C-7L8" label="Deleted Class" group-order="1"/>
+            <concept id="1YPN93VQ7-4KBJ8F-7LT" parent-id="1YPN93VQ6-1DY755C-7L8" label="Relevant Class" group-order="4"/>
+            <concept id="22C91N9JM-2DWRDP5-SR" label="????"/>
+            <concept id="1YPN93VQ7-JNHZ3N-7LK" parent-id="1YPN93VQ6-1DY755C-7L8" label="Modified Class" group-order="2"/>
+            <concept id="22C8PM0YB-WD7BGZ-3NN" parent-id="22C91N9JM-2DWRDP5-SR" label="createEndXSectLabel(), stfdrawn.c" group-order="5"/>
+            <concept id="22C6NVGYP-20YN18N-290" parent-id="22C8PSQYW-B6G2N7-46B" label="ProStructuresExtensions.dll" group-order="3"/>
+            <concept id="22C6LRQSZ-6CWJCW-1ZZ" label="????"/>
+            <concept id="1YXRHDVZN-4G97C-2L4" parent-id="22C91N9JM-2DWRDP5-SR" label="StrDrawings.dll" group-order="9"/>
+            <concept id="22C8MGGGS-1CQJT0S-2Q7" parent-id="22C91N9JM-2DWRDP5-SR" label="STFDrawnAnnote_annotateXSect(), stfdrawn.c" group-order="1"/>
+            <concept id="22C8PJ8GK-B279NX-395" parent-id="22C91N9JM-2DWRDP5-SR" label="createEndXSectStandardLabels(), stfdrawn.c" group-order="3"/>
+            <concept id="1YPN94VPM-29L2FCV-7SM" parent-id="1YPN93VQ6-1DY755C-7L8" label="Sub Class" group-order="9"/>
+            <concept id="1YPN96PLN-2C9DLZM-84P" parent-id="1YPN93VQ6-1DY755C-7L8" label="Comments:" group-order="10"/>
+            <concept id="1YPN93VQ8-T9K4BM-7M0" parent-id="1YPN93VQ6-1DY755C-7L8" label="Comment Text" group-order="6"/>
+            <concept id="1YPN93VQ6-1DY755C-7L8" label="Legend"/>
+            <concept id="1YTG554CQ-1PCTTQ8-K2H" parent-id="1YTG55NJ3-1CC8LH7-KB7" label="Library name" group-order="2"/>
+            <concept id="22C8PSQYW-B6G2N7-46B" label="????"/>
+            <concept id="22C8MBVD5-226R87M-2BC" parent-id="22C8PSQYW-B6G2N7-46B" label="getXSectForwardAnnotation(), PsElementHandler.cpp" group-order="2"/>
+            <concept id="1YTG54TSW-1N2NGLV-K1Z" parent-id="1YTG55NJ3-1CC8LH7-KB7" label="Some Class" group-order="1"/>
+            <concept id="1YPN94PG8-D3Y60W-7S3" parent-id="1YPN93VQ6-1DY755C-7L8" label="Base class" group-order="8"/>
+            <concept id="1YPN93VQ8-13FL3PK-7LX" parent-id="1YPN93VQ6-1DY755C-7L8" label="Legend:" group-order="5"/>
+            <concept id="22C6L7CH1-16RWPRX-1J3" parent-id="22C6LRQSZ-6CWJCW-1ZZ" label="TFDocElmInfo_computeTransformsBeforeOutputGathered(), tfdocelminfo.c" group-order="1"/>
+            <concept id="22C8QKVGK-1RTX60F-5D4" parent-id="22C91N9JM-2DWRDP5-SR" label="swapLeftRightTextJustification(), stfdrawn.c" group-order="7"/>
+            <concept id="1YTG55NJ3-1CC8LH7-KB7" label="????"/>
+            <concept id="1YXRFNXVH-5R4Y83-119" parent-id="22C91N9JM-2DWRDP5-SR" label="createLabelElement(), stfdrawn.c" group-order="6"/>
+            <concept id="22C8PK0HF-1XLFY9Y-3G2" parent-id="22C91N9JM-2DWRDP5-SR" label="createEndXSectCustomLabels(), stfdrawn.c" group-order="4"/>
+            <concept id="1YTG52RS4-5YMTGQ-JJW" parent-id="1YPN93VQ6-1DY755C-7L8" label="Libraries:" group-order="11"/>
+            <concept id="22C6L5XWG-14YD505-182" parent-id="22C6LRQSZ-6CWJCW-1ZZ" label="TfDrawings.dll" group-order="2"/>
+            <concept id="22C8QH31B-45VRCH-549" parent-id="22C91N9JM-2DWRDP5-SR" label="OrientationVerifier" group-order="8"/>
+        </concept-list>
+        <connection-list>
+            <connection id="22C8QL7TF-14QX9WS-5HG" from-id="1YXRFNXVH-5R4Y83-119" to-id="22C6L7CH1-16RWPRX-1J3"/>
+            <connection id="22C8PQ62W-1M805PC-3YP" from-id="22C8PK0HF-1XLFY9Y-3G2" to-id="22C8PM0YB-WD7BGZ-3NN"/>
+            <connection id="22C8PR4DZ-1W3CDPJ-3ZY" from-id="22C8MGGGS-1CQJT0S-2Q7" to-id="22C8PGRW6-1QFFF5T-32P"/>
+            <connection id="22C8PP04C-T907DZ-3V1" from-id="22C8PM0YB-WD7BGZ-3NN" to-id="1YXRFNXVH-5R4Y83-119"/>
+            <connection id="22C8PQNT4-12Y2867-3Z4" from-id="22C8PGRW6-1QFFF5T-32P" to-id="22C8PJ8GK-B279NX-395"/>
+            <connection id="22C91MPYL-1SF0HCP-RZ" from-id="1YXRFNXVH-5R4Y83-119" to-id="22C8QKVGK-1RTX60F-5D4"/>
+            <connection id="22C8QLMSW-1TR84N8-5LG" from-id="22C8MBVD5-226R87M-2BC" to-id="22C8MGGGS-1CQJT0S-2Q7"/>
+            <connection id="1YPN9589C-MJQDKH-7V1" from-id="1YPN94VPM-29L2FCV-7SM" to-id="1YPN94PG8-D3Y60W-7S3"/>
+            <connection id="22C8PQ0KZ-1ZKT0SB-3Y9" from-id="22C8PJ8GK-B279NX-395" to-id="22C8PM0YB-WD7BGZ-3NN"/>
+            <connection id="22C8PQV5J-1R1T479-3ZK" from-id="22C8PGRW6-1QFFF5T-32P" to-id="22C8PK0HF-1XLFY9Y-3G2"/>
+            <connection id="22C8MF7D9-20GZLWK-2KK" from-id="22C6NX5PP-K2R8Z4-2JP" to-id="22C8MBVD5-226R87M-2BC"/>
+            <connection id="22C8QK8VK-15W7G7Z-5BX" from-id="1YXRFNXVH-5R4Y83-119" to-id="22C8QH31B-45VRCH-549"/>
+        </connection-list>
+        <concept-appearance-list>
+            <concept-appearance id="1YPN94DQB-1P342JY-7RG" x="105" y="280" width="92" height="19" font-style="bold|underlined" background-color="240,240,240,0" border-color="240,240,240,0" border-shape="rectangle"/>
+            <concept-appearance id="22C6NX5PP-K2R8Z4-2JP" x="500" y="743" width="167" height="29" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="167" min-height="29" max-width="-1.0"/>
+            <concept-appearance id="1YPN93VQ7-3LZ0KK-7LP" x="111" y="150" width="86" height="33" background-image-style="full" stylesheet-id="1YTC9RNT9-1DLYR3G-27W"/>
+            <concept-appearance id="22C8PGRW6-1QFFF5T-32P" x="502" y="484" width="185" height="28" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="185" min-height="28" max-width="-1.0"/>
+            <concept-appearance id="1YPN93VQ7-TCHTJY-7LD" x="121" y="236" width="106" height="33" background-image-style="full" stylesheet-id="1YTC9S9X6-1DDND5R-2J0"/>
+            <concept-appearance id="1YPN93VQ7-4KBJ8F-7LT" x="125" y="107" width="112" height="33" background-image-style="full" stylesheet-id="1YTC9R9TC-1JT2DG0-24W"/>
+            <concept-appearance id="22C91N9JM-2DWRDP5-SR" x="507" y="360" width="607" height="428" expanded="true" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0"
+                border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            <concept-appearance id="1YPN93VQ7-JNHZ3N-7LK" x="123" y="193" width="110" height="33" background-image-style="full" stylesheet-id="1YTC9RZVZ-2BF43W4-2BV"/>
+            <concept-appearance id="22C8PM0YB-WD7BGZ-3NN" x="500" y="335" width="223" height="28" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="223" min-height="28" max-width="-1.0"/>
+            <concept-appearance id="22C6NVGYP-20YN18N-290" x="502" y="627" width="196" height="27" font-name="Verdana" font-size="12" font-style="bold" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="180" min-height="27" max-width="-1.0"/>
+            <concept-appearance id="22C6LRQSZ-6CWJCW-1ZZ" x="622" y="139" width="491" height="91" expanded="true" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0"
+                border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            <concept-appearance id="1YXRHDVZN-4G97C-2L4" x="500" y="166" width="113" height="20" background-image-style="full" stylesheet-id="1YTC9SYFN-V52VTJ-2VB"/>
+            <concept-appearance id="22C8MGGGS-1CQJT0S-2Q7" x="501" y="546" width="292" height="36" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="292" min-height="36" max-width="-1.0"/>
+            <concept-appearance id="22C8PJ8GK-B279NX-395" x="361" y="416" width="284" height="34" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="284" min-height="34" max-width="-1.0"/>
+            <concept-appearance id="1YPN94VPM-29L2FCV-7SM" x="118" y="376" width="83" height="33" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="12" background-color="237,244,246,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            <concept-appearance id="1YPN96PLN-2C9DLZM-84P" x="103" y="408" width="84" height="19" background-image-style="full" stylesheet-id="1YTC9SYFN-V52VTJ-2VB"/>
+            <concept-appearance id="1YPN93VQ8-T9K4BM-7M0" x="118" y="442" width="113" height="33" background-image-style="full" stylesheet-id="1YTC9SLJM-248F7-2P5"/>
+            <concept-appearance id="1YPN93VQ6-1DY755C-7L8" x="93" y="161" width="153" height="466" expanded="true" background-color="240,240,240,0" border-shape="rectangle" stylesheet-id="1YPN93VQ7-WFLMBT-7LC"/>
+            <concept-appearance id="1YTG554CQ-1PCTTQ8-K2H" x="113" y="540" width="97" height="20" background-image-style="full" stylesheet-id="1YTC9SYFN-V52VTJ-2VB"/>
+            <concept-appearance id="22C8PSQYW-B6G2N7-46B" x="499" y="621" width="364" height="164" expanded="true" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0"
+                border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            <concept-appearance id="22C8MBVD5-226R87M-2BC" x="500" y="672" width="333" height="36" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="333" min-height="36" max-width="-1.0"/>
+            <concept-appearance id="1YTG54TSW-1N2NGLV-K1Z" x="112" y="583" width="94" height="33" background-image-style="full" stylesheet-id="1YTC9R9TC-1JT2DG0-24W"/>
+            <concept-appearance id="1YPN94PG8-D3Y60W-7S3" x="120" y="315" width="86" height="33" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="12" background-color="237,244,246,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            <concept-appearance id="1YPN93VQ8-13FL3PK-7LX" x="105" y="67" width="89" height="25" font-size="18" font-style="bold" background-color="240,240,240,0" border-color="240,240,240,0" border-shape="rectangle" stylesheet-id="1YPN93VQ7-WFLMBT-7LC"/>
+            <concept-appearance id="22C6L7CH1-16RWPRX-1J3" x="496" y="107" width="461" height="33" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,255,0,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="119" min-height="33" max-width="-1.0"/>
+            <concept-appearance id="22C8QKVGK-1RTX60F-5D4" x="378" y="201" width="273" height="28" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="267" min-height="28" max-width="-1.0"/>
+            <concept-appearance id="1YTG55NJ3-1CC8LH7-KB7" x="124" y="627" width="128" height="89" expanded="true" background-image-style="full" stylesheet-id="1YTC9VSXK-1277GNP-3RG"/>
+            <concept-appearance id="1YXRFNXVH-5R4Y83-119" x="499" y="272" width="225" height="36" background-image-style="full" min-width="221" min-height="32" stylesheet-id="1YTC9RZVZ-2BF43W4-2BV"/>
+            <concept-appearance id="22C8PK0HF-1XLFY9Y-3G2" x="660" y="414" width="271" height="32" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="271" min-height="32" max-width="-1.0"/>
+            <concept-appearance id="1YTG52RS4-5YMTGQ-JJW" x="95" y="491" width="72" height="19" background-image-style="full" stylesheet-id="1YTC9SYFN-V52VTJ-2VB"/>
+            <concept-appearance id="22C6L5XWG-14YD505-182" x="494" y="62" width="106" height="20" font-name="Verdana" font-size="12" font-style="bold" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            <concept-appearance id="22C8QH31B-45VRCH-549" x="628" y="200" width="129" height="29" font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="0,200,255,255" border-color="0,0,0,255"
+                border-style="solid" border-thickness="1" border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="129" min-height="29" max-width="-1.0"/>
+        </concept-appearance-list>
+        <connection-appearance-list>
+            <connection-appearance id="22C8QL7TF-14QX9WS-5HG" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8PQ62W-1M805PC-3YP" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8PR4DZ-1W3CDPJ-3ZY" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8PP04C-T907DZ-3V1" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8PQNT4-12Y2867-3Z4" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C91MPYL-1SF0HCP-RZ" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8QLMSW-1TR84N8-5LG" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="1YPN9589C-MJQDKH-7V1" from-pos="center" to-pos="center"/>
+            <connection-appearance id="22C8PQ0KZ-1ZKT0SB-3Y9" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8PQV5J-1R1T479-3ZK" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8MF7D9-20GZLWK-2KK" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+            <connection-appearance id="22C8QK8VK-15W7G7Z-5BX" from-pos="center" to-pos="bottom" color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+        </connection-appearance-list>
+        <style-sheet-list>
+            <style-sheet id="_Default_">
+                <map-style background-color="255,255,255,0"/>
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="237,244,246,255" background-image-style="full" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+                <linking-phrase-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="1" background-color="0,0,255,0" background-image-style="full" border-color="0,0,0,0" border-style="solid" border-thickness="1"
+                    border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none"/>
+                <connection-style color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+                <resource-style font-name="SanSerif" font-size="12" font-style="plain" font-color="0,0,0,255" background-color="192,192,192,255"/>
+            </style-sheet>
+            <style-sheet id="_LatestChanges_">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+                <linking-phrase-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="1" background-color="0,0,255,0" border-color="0,0,0,0" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none"/>
+                <connection-style color="0,0,0,255" style="solid" thickness="1" arrowhead="if-to-concept-and-slopes-up"/>
+                <resource-style font-name="SanSerif" font-size="12" font-style="plain" font-color="0,0,0,255" background-color="192,192,192,255"/>
+            </style-sheet>
+            <style-sheet id="1YTC9RNT9-1DLYR3G-27W" name="New Class">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="12" background-color="0,255,0,255" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTC9S9X6-1DDND5R-2J0" name="Deleted Class">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="12" background-color="204,51,0,255" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTC9R9TC-1JT2DG0-24W" name="Relevant Class">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="12" background-color="237,244,246,255" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTC9RZVZ-2BF43W4-2BV" name="Modified Class">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="12" background-color="0,200,255,255" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTC9SYFN-V52VTJ-2VB" name="Title">
+                <concept-style font-name="Verdana" font-size="12" font-style="bold|underlined" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="240,240,240,0" border-style="solid" border-thickness="1"
+                    border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YTC9SLJM-248F7-2P5" name="Comment">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="12" background-color="240,240,240,0" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+            <style-sheet id="1YPN93VQ7-WFLMBT-7LC">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="237,244,246,255" background-image-style="full" border-color="0,0,0,255" border-style="solid" border-thickness="1"
+                    border-shape="rounded-rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+                <linking-phrase-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="1" background-color="0,0,255,0" background-image-style="full" border-color="0,0,0,0" border-style="solid" border-thickness="1"
+                    border-shape="rectangle" border-shape-rrarc="15.0" text-alignment="center" shadow-color="none"/>
+                <connection-style color="0,0,0,255" style="solid" thickness="1" type="straight" arrowhead="if-to-concept-and-slopes-up"/>
+                <resource-style font-name="SanSerif" font-size="12" font-style="plain" font-color="0,0,0,255" background-color="192,192,192,255"/>
+            </style-sheet>
+            <style-sheet id="1YTC9VSXK-1277GNP-3RG" name="Group">
+                <concept-style font-name="Verdana" font-size="12" font-style="plain" font-color="0,0,0,255" text-margin="4" background-color="240,240,240,0" border-color="0,0,0,255" border-style="solid" border-thickness="1" border-shape="rectangle"
+                    border-shape-rrarc="15.0" text-alignment="center" shadow-color="none" min-width="-1" min-height="-1" max-width="-1.0"/>
+            </style-sheet>
+        </style-sheet-list>
+        <extra-graphical-properties-list>
+            <properties-list id="file:////W:/DevArea/Bentley/OBD.26.IFC/src/building/OpenBuildings/.github/skills/migration-document/references/SoftwareDesign-examples/SectionAnnoDesign.cmap">
+                <property key="StyleSheetGroup_0" value="//*@!#$%%^&amp;*()() No Grouped StyleSheets @:1YTC9R9TC-1JT2DG0-24W:1YTC9RNT9-1DLYR3G-27W:1YTC9RZVZ-2BF43W4-2BV:1YTC9S9X6-1DDND5R-2J0:1YTC9SLJM-248F7-2P5:1YTC9SYFN-V52VTJ-2VB:1YTC9VSXK-1277GNP-3RG"/>
+            </properties-list>
+        </extra-graphical-properties-list>
+    </map>
+</cmap>
