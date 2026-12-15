@@ -304,7 +304,7 @@ class ProjectMakerTests(unittest.TestCase):
         self.write("generated/legacy.build.cmd", "@echo off\n")
         args = pm.parser().parse_args([str(repo), "tfelement",
             "--src-root", str(src), "--non-interactive"])
-        with patch("project_maker.workspace_roots", return_value=(bentley_root, output)), \
+        with patch("project_maker.workspace_root", return_value=output), \
                 contextlib.redirect_stdout(io.StringIO()):
             paths = pm.generate(args)
         self.assertEqual(len(paths), 4)
@@ -747,10 +747,8 @@ class ProjectMakerTests(unittest.TestCase):
         with self.assertRaisesRegex(pm.GenerationError, "Conflicting"):
             pm.merge_solution(text, [("native", r"elsewhere\native.vcxproj", pm.CPP_GUID)])
 
-    def test_workspace_roots_match_requested_directory_layout(self):
-        bentley_root, solution_root = pm.workspace_roots()
-        self.assertEqual(bentley_root, Path(__file__).resolve().parent.parent.parent)
-        self.assertEqual(solution_root, Path(__file__).resolve().parent.parent)
+    def test_workspace_root_matches_requested_directory_layout(self):
+        self.assertEqual(pm.workspace_root(), Path(__file__).resolve().parent.parent.parent)
         self.assertIsNone(pm.parser().parse_args(["OBD.26.Escalations\\OpenBuildings", "tfelement"]).output)
 
     def test_project_folder_is_absolute_or_relative_to_cwd(self):

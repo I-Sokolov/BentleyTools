@@ -943,9 +943,8 @@ def batch_arg(value: str) -> str:
     return '"' + value.replace("%", "%%") + '"'
 
 
-def workspace_roots() -> tuple[Path, Path]:
-    app_dir = Path(__file__).resolve().parent
-    return app_dir.parent.parent, app_dir.parent
+def workspace_root() -> Path:
+    return Path(__file__).resolve().parent.parent.parent
 
 
 def build_wrapper(repo: Path, part: str, strategy: str) -> str:
@@ -982,7 +981,7 @@ def parser() -> argparse.ArgumentParser:
     result.add_argument("--out-root", type=Path, help="Default: OutRoot, bb/env.bat, then projectFolder/bb/out")
     result.add_argument("--src-root", type=Path, help="Default: SrcRoot or a definition in bb/env.bat")
     result.add_argument("--log", type=Path, help="Explicit log file instead of recursive lookup")
-    result.add_argument("--output", type=Path, help="Output directory (default: parent of ConvertBB2VS)")
+    result.add_argument("--output", type=Path, help="Output directory (default: ..\\.. relative to the script folder)")
     result.add_argument("--strategy", help="Argument passed to repository env.bat (defaults to repository name)")
     result.add_argument("--framework", help="Explicit C# .NET Framework version, e.g. v4.8")
     result.add_argument("--debug-exe", type=Path, help="Host program launched by the VS debugger")
@@ -994,7 +993,7 @@ def parser() -> argparse.ArgumentParser:
 def generate(args: argparse.Namespace) -> list[Path]:
     if not re.fullmatch(r"[A-Za-z0-9_][A-Za-z0-9_.-]*", args.part) or args.part.endswith("."):
         raise GenerationError("Part name must contain only letters, digits, underscores, dots or hyphens.")
-    _, default_output = workspace_roots()
+    default_output = workspace_root()
     repo = environment_path(args.project_folder).resolve()
     if not repo.is_dir():
         raise GenerationError(f"Repository directory does not exist: {repo}")

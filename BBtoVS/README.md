@@ -1,18 +1,19 @@
-# ConvertBB2VS
+# BBtoVS
 
 Python 3.10+ console utility, standard library only. It reads existing Bentley
 build logs; it never builds, pulls packages, or modifies source makefiles.
-The tool is located at `W:\DevArea\Bentley\VS\ConvertBB2VS`.
-The shared solution defaults to `W:\DevArea\Bentley\VS\MyBentley.sln`, and
+The tool is located in the `BBtoVS` folder of the BentleyTools repository.
+The output root defaults to `..\..` relative to the script folder.
+The shared solution defaults to `<output>\MyBentley.sln`, and
 generated projects and build wrappers are stored in
-`W:\DevArea\Bentley\VS\projects`. `--output` changes that output root.
+`<output>\projects`. `--output` changes that output root.
 
 ## Usage
 
 From PowerShell in the OpenBuildings repository:
 
 ```powershell
-..\..\VS\ConvertBB2VS\convert.ps1 . tfelement
+<path-to>\BBtoVS\convert.ps1 . tfelement
 ```
 
 `convert.ps1` and `convert.bat` accept exactly two arguments: a project folder
@@ -29,11 +30,11 @@ that folder's name.
 For diagnostics or custom configurations, invoke Python directly:
 
 ```powershell
-python .\project_maker.py W:\DevArea\Bentley\OBD.26.Escalations\OpenBuildings tfelement
+python .\project_maker.py W:\Be\OBD.26.Escalations\OpenBuildings tfelement
 ```
 
-For example, from `W:\DevArea\Bentley`, use
-`.\VS\ConvertBB2VS\convert.ps1 .\OBD.26.Escalations\OpenBuildings tfelement`.
+For example, from the folder containing the repositories, use
+`<path-to>\BBtoVS\convert.ps1 .\OBD.26.Escalations\OpenBuildings tfelement`.
 The project folder may be outside the Bentley directory. Changing the current
 working directory does not change the default solution or project output folder.
 
@@ -162,6 +163,6 @@ Aggregate Parts without `BMakeFile` are not yet supported.
 ## Tests (no Bentley compilation)
 
 ```powershell
-Set-Location W:\DevArea\Bentley\VS\ConvertBB2VS
+Set-Location <path-to>\BBtoVS
 python -B -m unittest -v
 ```
